@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset=".52" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="120" r="280" fill="#7C3AED" opacity=".22"/>
+  <circle cx="120" cy="540" r="280" fill="#38BDF8" opacity=".18"/>
+  <rect x="88" y="88" width="1024" height="454" rx="34" fill="#1E293B" opacity=".74" stroke="#38BDF8" stroke-opacity=".24"/>
+  <text x="140" y="198" fill="#38BDF8" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800">VIVEK PATEL</text>
+  <text x="140" y="295" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="58" font-weight="800">Freelance Developer</text>
+  <text x="140" y="365" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="54" font-weight="800">&amp; Multilingual Specialist</text>
+  <text x="142" y="445" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="26">Web development, automation, transcription, and translation.</text>
+  <rect x="900" y="222" width="140" height="140" rx="34" fill="url(#a)"/>
+  <text x="970" y="310" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="48" font-weight="800">VP</text>
+</svg>
